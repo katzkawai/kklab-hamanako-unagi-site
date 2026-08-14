@@ -13,6 +13,7 @@
 - **デザイン**: 深い藍 × 金色 × 朱色の和モダンパレット、自作SVGイラストによる表現
 - **対応**: レスポンシブ（スマートフォン・タブレット・PC）、モバイルはハンバーガーメニュー
 - **アクセシビリティ**: aria属性・パンくずリスト・`prefers-reduced-motion` 対応
+- **構築環境**: [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) と **DeepSeek V4 Flash**（AIエージェント）により生成・構築されたサイトです
 
 ### ページ構成
 
@@ -93,3 +94,7 @@ python3 -m http.server 4173
 - `gh api` で GitHub Pages を有効化（`main` ブランチのルートからデプロイ）
 - 公開URL: https://katzkawai.org/kklab-hamanako-unagi-site/
 - README に公開URLの記載を追加
+
+### 2026-08-14 — v1.1.1 構築環境の明記
+
+- README のサイト概要に、本サイトが DeepSeek Harness と DeepSeek V4 Flash により構築されたことを追記
