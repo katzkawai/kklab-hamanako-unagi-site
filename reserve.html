@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご予約 | 浜名湖うなぎ処 湖月</title>
+  <meta name="description" content="浜名湖うなぎ処 湖月のご予約。お席のご予約フォーム。お持ち帰りのご注文も承ります。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%231c2541'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23ffd97a' font-family='serif'>湖</text></svg>">
+</head>
+<body data-page="reserve">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <p class="page-hero__en reveal">Reservation</p>
+        <h1 class="page-hero__title reveal" data-delay="1">ご予約</h1>
+        <p class="page-hero__lead reveal" data-delay="2">
+          お席のご予約・お持ち帰りのご注文は、こちらから承ります。
+          ご不明な点はお電話でもお気軽にどうぞ。
+        </p>
+      </div>
+    </section>
+
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <div class="container">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li aria-current="page">ご予約</li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- ================= RESERVATION FORM ================= -->
+    <section class="section" aria-labelledby="reserve-title">
+      <div class="container" style="max-width:760px">
+        <div class="section-head reveal">
+          <p class="section-head__en">Reservation Form</p>
+          <h2 class="section-head__title" id="reserve-title">ご予約フォーム</h2>
+          <p class="section-head__desc">
+            以下のフォームにご入力のうえ送信してください。折り返しご予約の確認を
+            お電話にてご連絡いたします。（※本サイトはサンプルサイトのため、送信は行われません）
+          </p>
+        </div>
+
+        <form class="reserve-form reveal" novalidate>
+          <div class="form-group">
+            <label for="name">お名前 <span class="required">必須</span></label>
+            <input type="text" id="name" name="name" placeholder="例：湖月 太郎" required>
+          </div>
+
+          <div class="form-group">
+            <label for="tel">お電話番号 <span class="required">必須</span></label>
+            <input type="tel" id="tel" name="tel" placeholder="例：053-000-0000" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">ご来店日 <span class="required">必須</span></label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="time">ご来店時間 <span class="required">必須</span></label>
+              <select id="time" name="time" required>
+                <option value="">選択してください</option>
+                <option>11:00</option>
+                <option>11:30</option>
+                <option>12:00</option>
+                <option>12:30</option>
+                <option>13:00</option>
+                <option>17:00</option>
+                <option>17:30</option>
+                <option>18:00</option>
+                <option>18:30</option>
+                <option>19:00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="people">人数 <span class="required">必須</span></label>
+              <select id="people" name="people" required>
+                <option value="">選択してください</option>
+                <option>1名</option>
+                <option>2名</option>
+                <option>3名</option>
+                <option>4名</option>
+                <option>5名</option>
+                <option>6名以上</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="purpose">ご用途</label>
+              <select id="purpose" name="purpose">
+                <option value="">選択してください</option>
+                <option>一般</option>
+                <option>お祝い</option>
+                <option>法事</option>
+                <option>接待</option>
+                <option>その他</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">ご要望・備考</label>
+            <textarea id="message" name="message" rows="4" placeholder="テラス席希望、お子様連れなど、お気軽にご記入ください"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--vermilion">この内容で予約する</button>
+            <a href="access.html" class="btn btn--outline-dark">店舗情報を見る</a>
+          </div>
+        </form>
+
+        <div class="reserve-note reveal">
+          <h3>ご予約・お問い合わせ</h3>
+          <p>お電話：<strong>053-000-0000</strong>（受付 10:00–19:00）</p>
+          <p>お持ち帰りのご注文は、前日 19:00 までにお電話ください。</p>
+          <p style="margin-top:10px;font-size:12.5px;color:var(--text-light)">
+            ※本サイトはサンプル用に作成した架空の店舗サイトです。電話番号・住所・営業時間などの店舗情報はすべて架空のもので、実際のご予約・ご連絡はできません。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <button class="to-top" id="to-top" aria-label="ページの先頭へ戻る">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

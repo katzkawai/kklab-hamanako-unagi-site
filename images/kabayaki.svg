@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="うなぎの蒲焼のイラスト">
+  <defs>
+    <linearGradient id="kabaTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b3541e"/>
+      <stop offset="50%" stop-color="#8a3c14"/>
+      <stop offset="100%" stop-color="#6b2d0e"/>
+    </linearGradient>
+    <linearGradient id="kabaSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b2d0e"/>
+      <stop offset="100%" stop-color="#4a1f09"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4ede0"/>
+      <stop offset="100%" stop-color="#ddd0b8"/>
+    </linearGradient>
+    <linearGradient id="glaze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffd97a" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#ffd97a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffd97a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="480" height="320" rx="24" fill="#1c2541"/>
+  <circle cx="240" cy="160" r="140" fill="none" stroke="#c9a227" stroke-width="1.2" opacity="0.35" stroke-dasharray="3 8"/>
+
+  <!-- plate -->
+  <ellipse cx="240" cy="250" rx="190" ry="30" fill="url(#plate)"/>
+  <ellipse cx="240" cy="246" rx="190" ry="30" fill="#fbf6ea"/>
+  <ellipse cx="240" cy="246" rx="170" ry="25" fill="none" stroke="#d9cbb0" stroke-width="2"/>
+
+  <!-- grilling board -->
+  <g transform="translate(240 246)">
+    <rect x="-170" y="-88" width="340" height="16" rx="8" fill="url(#kabaSide)"/>
+    <!-- top piece -->
+    <path d="M-168 -88 C -120 -112, -40 -120, 0 -116 C 40 -112, 120 -104, 168 -88 L 168 -76 C 120 -92, 40 -100, 0 -104 C -40 -108, -120 -100, -168 -88 Z" fill="url(#kabaTop)"/>
+    <!-- grill marks -->
+    <g stroke="#4a1f09" stroke-width="5" opacity="0.55" stroke-linecap="round">
+      <line x1="-120" y1="-106" x2="-120" y2="-82"/>
+      <line x1="-72" y1="-111" x2="-72" y2="-86"/>
+      <line x1="-24" y1="-112" x2="-24" y2="-88"/>
+      <line x1="24" y1="-111" x2="24" y2="-87"/>
+      <line x1="72" y1="-108" x2="72" y2="-84"/>
+      <line x1="120" y1="-103" x2="120" y2="-80"/>
+    </g>
+    <!-- glaze highlight -->
+    <rect x="-168" y="-104" width="336" height="18" rx="9" fill="url(#glaze)"/>
+    <!-- sesame -->
+    <g fill="#f2e3b8" opacity="0.9">
+      <ellipse cx="-100" cy="-100" rx="2.2" ry="1.2" transform="rotate(30 -100 -100)"/>
+      <ellipse cx="-50" cy="-106" rx="2.2" ry="1.2" transform="rotate(-20 -50 -106)"/>
+      <ellipse cx="10" cy="-108" rx="2.2" ry="1.2" transform="rotate(45 10 -108)"/>
+      <ellipse cx="60" cy="-104" rx="2.2" ry="1.2" transform="rotate(-10 60 -104)"/>
+      <ellipse cx="110" cy="-98" rx="2.2" ry="1.2" transform="rotate(25 110 -98)"/>
+      <ellipse cx="-30" cy="-96" rx="2" ry="1.1" transform="rotate(15 -30 -96)"/>
+      <ellipse cx="35" cy="-98" rx="2" ry="1.1" transform="rotate(-35 35 -98)"/>
+      <ellipse cx="85" cy="-92" rx="2" ry="1.1" transform="rotate(50 85 -92)"/>
+      <ellipse cx="-140" cy="-94" rx="2" ry="1.1" transform="rotate(-15 -140 -94)"/>
+      <ellipse cx="150" cy="-92" rx="2" ry="1.1" transform="rotate(20 150 -92)"/>
+    </g>
+  </g>
+
+  <!-- steam -->
+  <g stroke="#fff" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M160 120 q-8 -18 4 -30 q12 -12 0 -26"/>
+    <path d="M240 108 q-8 -18 4 -30 q12 -12 0 -26"/>
+    <path d="M320 120 q-8 -18 4 -30 q12 -12 0 -26"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#ffd97a">
+    <path d="M380 90 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 Z" opacity="0.85"/>
+    <path d="M100 80 l2.4 6.4 l6.4 2.4 l-6.4 2.4 l-2.4 6.4 l-2.4 -6.4 l-6.4 -2.4 l6.4 -2.4 Z" opacity="0.6"/>
+  </g>
+</svg>
