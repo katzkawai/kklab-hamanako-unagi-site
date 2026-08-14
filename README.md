@@ -65,6 +65,11 @@ python3 -m http.server 4173
 # → http://127.0.0.1:4173 をブラウザで開く
 ```
 
+## 公開URL（GitHub Pages）
+
+- **https://katzkawai.org/kklab-hamanako-unagi-site/** （カスタムドメイン）
+- デプロイ元: `main` ブランチのルートディレクトリ（`gh api` で Pages を有効化）
+
 ## 更新履歴
 
 ### 2026-08-14 — v1.0 初回リリース
@@ -82,3 +87,9 @@ python3 -m http.server 4173
 - 全ページ下部の店舗情報ブロックに「店舗情報はすべて架空」の注記を追加
 - フッターの注記をより明確な表現に更新
 - 予約ページの連絡先欄に「実際のご予約・ご連絡はできません」の注記を追加
+
+### 2026-08-14 — v1.1 GitHub Pagesで公開
+
+- `gh api` で GitHub Pages を有効化（`main` ブランチのルートからデプロイ）
+- 公開URL: https://katzkawai.org/kklab-hamanako-unagi-site/
+- README に公開URLの記載を追加
